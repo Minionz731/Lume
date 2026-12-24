@@ -93,7 +93,7 @@ h1, h2, h3, h4, h5, h6 {
     gap: 2rem;
 }
 
-.logo h1 {
+.logo .logo-text {
     font-family: 'Playlist Script', 'Great Vibes', cursive;
     font-size: 2.2rem;
     color: var(--primary-color);
@@ -207,7 +207,7 @@ h1, h2, h3, h4, h5, h6 {
         font-size: 0.9rem;
     }
 
-    .logo h1 {
+    .logo .logo-text {
         font-size: 1.9rem;
     }
 }
@@ -227,7 +227,7 @@ h1, h2, h3, h4, h5, h6 {
     padding-left: 20px;
 }
 
-.hero-content h2 {
+.hero-content h1 {
     font-family: 'Great Vibes', cursive;
     font-weight: 400;
     font-size: 4.5rem;
@@ -839,7 +839,7 @@ h1, h2, h3, h4, h5, h6 {
         padding: 2rem 0;
     }
 
-    .hero-content h2 {
+    .hero-content h1 {
         font-size: 3.2rem;
     }
 
@@ -928,7 +928,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 480px) {
-    .hero-content h2 {
+    .hero-content h1 {
         font-size: 2.6rem;
     }
 
@@ -950,7 +950,7 @@ h1, h2, h3, h4, h5, h6 {
         font-size: 0.85rem;
     }
 
-    .logo h1 {
+    .logo .logo-text {
         font-size: 1.6rem;
     }
 }
@@ -1082,4 +1082,31 @@ h1, h2, h3, h4, h5, h6 {
 .estimate strong {
     color: var(--lavender);
     font-size: 1.15rem;
+}
+
+/* FAQ */
+.faq {
+    padding: 6rem 0;
+    background-color: white;
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--tint-2);
+}
+
+.faq-item summary {
+    padding: 1.25rem 0;
+    font-weight: 600;
+    color: var(--text-dark);
+    cursor: pointer;
+}
+
+.faq-item p {
+    padding-bottom: 1.25rem;
+    color: var(--text-light);
 }

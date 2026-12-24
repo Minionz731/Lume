@@ -1,6 +1,6 @@
-# Lumé by Keisha | Luxury Wellness & Skin Care Website
+# Lumé by Kiesha | Luxury Wellness & Skin Care Website
 
-Welcome to the Lumé by Keisha repository! This is a luxurious, fully responsive website for a mobile wellness and skin care service based in Johannesburg, South Africa.
+Welcome to the Lumé by Kiesha repository! This is a luxurious, fully responsive website for a mobile wellness and skin care service based in Johannesburg, South Africa.
 
 ## Features
 
@@ -86,7 +86,7 @@ const whatsappNumber = '27637578070'; // Add your WhatsApp number
 
 ## License
 
-This website template is created for Lumé by Keisha. All rights reserved.
+This website template is created for Lumé by Kiesha. All rights reserved.
 
 
 **Created for luxury wellness experiences**
