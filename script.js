@@ -30,7 +30,7 @@ bookingForm.addEventListener('submit', (e) => {
     const addons = selectedValues('addons');
     const location = document.getElementById('location').value;
 
-    const message = `Hi! I would like to book or inquire about a session at Lumé by Keisha.
+    const message = `Hi! I would like to book or inquire about a session at Lumé by Kiesha.
 
 Name: ${name}
 Email: ${email}
